@@ -25,6 +25,15 @@ Welcome to the **Agentic AI Revision** repository! This project serves as a stru
    - Binding tools directly to LLMs using the native `.bind_tools()` interface.
    - Understanding model-driven tool calling outputs (`tool_calls`) and how parameters are structured.
 
+5. **[Messages & Conversation in LangChain](file:///c:/Users/lenovo/Desktop/AgenticAI/Langchain/5_messages.ipynb)**
+   - Understanding System, Human, AI, and Tool messages.
+   - Learning why messages exist, how they standardise multi-turn conversation representation, and how lists of messages translate to raw model prompts.
+
+6. **[Structured Output & Parsing](file:///c:/Users/lenovo/Desktop/AgenticAI/Langchain/6_structured_output.ipynb)** (See also: **[Detailed Structured Output Guide](file:///c:/Users/lenovo/Desktop/AgenticAI/Langchain/6_Structured-Output-in-LangChain.ipynb)**)
+   - Extracting structured, machine-readable data using Pydantic models.
+   - Specifying `response_format` natively in `create_agent` to enforce schemas.
+   - Accessing structured payloads (`structured_response`), handling nested structures, and extracting raw messages alongside parsed outputs.
+
 ---
 
 ## 🛠️ Tech Stack & Environment
