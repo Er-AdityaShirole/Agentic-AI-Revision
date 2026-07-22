@@ -34,6 +34,16 @@ Welcome to the **Agentic AI Revision** repository! This project serves as a stru
    - Specifying `response_format` natively in `create_agent` to enforce schemas.
    - Accessing structured payloads (`structured_response`), handling nested structures, and extracting raw messages alongside parsed outputs.
 
+7. **[Middleware in LangChain](file:///c:/Users/lenovo/Desktop/AgenticAI/Langchain/7_Middleware-Overview.md)**
+   - Understanding LangChain middlewares as checkpoints sitting between applications and LLMs.
+   - Implementing **Summarization Middleware** to compress conversation history.
+   - Implementing **Human-in-the-loop Middleware** to enforce approval/moderation steps before critical tool execution.
+
+### 📁 [Langgraph/](file:///c:/Users/lenovo/Desktop/AgenticAI/Langgraph)
+
+1. **[LangGraph Agent Workflows](file:///c:/Users/lenovo/Desktop/AgenticAI/Langgraph/1.ipynb)**
+   - Beginning revision of State Graphs and advanced workflows using LangGraph.
+
 ---
 
 ## 🛠️ Tech Stack & Environment
@@ -46,6 +56,8 @@ Welcome to the **Agentic AI Revision** repository! This project serves as a stru
   - `langchain-google-genai`
   - `langchain-groq`
   - `langchain-openai`
+  - `langgraph` (v1.2+)
+  - `langsmith`
   - `python-dotenv`
 
 ---
@@ -81,7 +93,8 @@ GOOGLE_API_KEY=your-google-api-key
 ---
 
 ## 📅 Roadmap & Next Steps
-- [ ] Implement multi-agent workflows using LangGraph state graphs.
+- [x] Complete revision of core LangChain updates (Unified initialization, streaming, custom tools, Pydantic parsing, and middleware).
+- [/] Implement multi-agent workflows using LangGraph state graphs.
 - [ ] Explore persistent agent state and memory checkpoints.
 - [ ] Integrate advanced RAG (Retrieval-Augmented Generation) patterns within agent loops.
 - [ ] Add unit testing for tool definitions and agent routes.
